@@ -4,7 +4,7 @@ $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 #1 URL
 #$url = "https://up.autodesk.com/2017/CDX/AB4AADCC-F890-4B4F-A7A6-B0FBD2386796/DesktopConnector-x64.exe"
 $url = "https://up.autodesk.com/2017/CDX/AB4AADCC-F890-4B4F-A7A6-B0FBD2386796/DesktopConnector-x64-" + $Env:ChocolateyPackageVersion + ".exe"
-$checksum = '0EFFAD95F60BCCBA73F35BF0A35F790534B7A4A6959ACD73B4CAACC12D0F2415'
+$checksum = '4AEBC1C91897B2ACC9616F5568077CE4859A7B3C6D4E3439A738400337553B24'
 
 . $toolsDir\helpers.ps1
 Invoke-Uninstall17
