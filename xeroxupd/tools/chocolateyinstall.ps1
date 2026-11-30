@@ -1,13 +1,13 @@
 ﻿$ErrorActionPreference = 'Stop';
 
-$PCL64 = 'https://download.support.xerox.com/pub/drivers/GLOBALPRINTDRIVER/drivers/win10x64/ar/UNIV_5.1076.4.0_PCL6_x64.zip'
-$PCL64_checksum = '09FCAE9C84572D30656F4CD56AE8B59CEA0D1653B83B8F96256754DC9EABBEAB'
-$PCL86 = 'https://download.support.xerox.com/pub/drivers/GLOBALPRINTDRIVER/drivers/win10/ar/UNIV_5.1076.4.0_PCL6_x86.zip'
-$PCL86_checksum = '27D8543F9AF8F12259F329B38495E41520AA1D74C9846C16201BA454DBB31307'
-$PS64 = 'https://download.support.xerox.com/pub/drivers/VLC8000W/drivers/win10x64/ar/UNIV_5.1076.4.0_PS_x64.zip'
-$PS64_checksum = '444A894CED690EEFE708770D6700F276EBC759312929517A11477D620108D4A4'
-$PS86 = 'https://download.support.xerox.com/pub/drivers/VLC8000W/drivers/win10/ar/UNIV_5.1076.4.0_PS_x86.zip'
-$PS86_checksum = '83BC0EEB04A75FDB9950647CD751548F4EAAA510EA62FE7825868A53D6377BAC'
+$PCL64 = 'https://download.support.xerox.com/pub/drivers/GLOBALPRINTDRIVER/drivers/win10x64/ar/UNIV_5.1116.2.0_PCL6_x64.zip'
+$PCL64_checksum = 'D25C343D51BEA1E6B03FF653D4ED1904CF1CA7229BB895BE1FE980490ED5B888'
+$PCL86 = 'https://download.support.xerox.com/pub/drivers/GLOBALPRINTDRIVER/drivers/win10/ar/UNIV_5.1116.2.0_PCL6_x86.zip'
+$PCL86_checksum = '433895ED6744C1BD846D19B57FE5B4934B0BCFE7E50D4D17A9B9F446D438769E'
+$PS64 = 'https://download.support.xerox.com/pub/drivers/VLC8000W/drivers/win10x64/ar/UNIV_5.1116.2.0_PS_x64.zip'
+$PS64_checksum = '5F9BC60BDD676B3504231C33F9664DE477C735FB53E37976D9B130E68520827B'
+$PS86 = 'https://download.support.xerox.com/pub/drivers/VLC8000W/drivers/win10/ar/UNIV_5.1116.2.0_PS_x86.zip'
+$PS86_checksum = 'B77A13498E4CDC96E8F091C2B3B8CB497A76E4AC88C3318FD364E13C42D8AA66'
 $extract = Join-Path $env:TEMP 'extract'
 
 $packageArgsPCL = @{
