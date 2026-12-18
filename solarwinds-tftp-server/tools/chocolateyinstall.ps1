@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop';
 
 $url = 'https://downloads.solarwinds.com/solarwinds/Release/FreeTool/SolarWinds-TFTP-Server.zip'
-$checksum = '256BD92DB5C06FFA9A303546BFDCB4542A6B1ACD46E77DEA3879693147C4387F'
+$checksum = '35CEAD721D74AB92EE3406AD886BA0AB546C9A27720CC8BB1ABD948A41555A4E'
 
 $packageArgsURL = @{
   packageName    = $env:ChocolateyPackageName
@@ -12,7 +12,7 @@ $packageArgsURL = @{
 }
 Install-ChocolateyZipPackage @packageArgsURL
 
-$setup = Join-Path $env:TEMP 'TFTPInstaller.msi'
+$setup = Join-Path $env:TEMP 'SolarWinds-TFTP-Server.msi'
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'msi'
