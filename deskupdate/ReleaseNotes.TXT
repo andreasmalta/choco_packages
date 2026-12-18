@@ -1,4 +1,4 @@
-DeskUpdate 5.02.0056 Release Notes
+DeskUpdate 5.02.0081 Release Notes
 ==================================
 
 Introduction
@@ -15,6 +15,60 @@ updates.
 Changes
 -------
 
+CHANGES FOR 5.02.0081
+
+* NEW: Enhancement of Endpoint Security
+* FIXED: Changed Panel Title from “Restart Required” to “Summary” when system is up to date and no restart is required.
+  Localization of “Summary” for all supported languages included.
+
+
+Known issues
+* The version information in the configuration file du.json does not change 
+  when updating from an older version of DeskUpdate to version to 5.02.74.
+* The new  LogPath  entry in the configuration file du.json is not added when 
+  updating from an older version of DeskUpdate to version to 5.02.64.
+* The weekly / monthly check for updates does not work when a proxy 
+  server is configured.
+  Workaround: Configure the proxy in the file DU.json with setting [MANUAL].
+* Trying to install the same version of DeskUpdate incorrectly shows a 
+  newer version being already installed.
+* The silent BIOS Update switch /SBU of the command line tool ducmd.exe is 
+  only supported by BIOS packages that have been created with Deskflash 
+  Instant SelfExtractor Packet Generator - DFIGEN 7.20.0093 or later.
+
+
+CHANGES FOR 5.02.0075
+
+* FIXED: Issue with Version-Tag in du.json preventing DeskUpdate.exe to started
+         when updating from old versions. 
+
+Known issues
+* The version information in the configuration file du.json does not change 
+  when updating from an older version of DeskUpdate to version to 5.02.74.
+* The new  LogPath  entry in the configuration file du.json is not added when 
+  updating from an older version of DeskUpdate to version to 5.02.64.
+* The weekly / monthly check for updates does not work when a proxy 
+  server is configured.
+  Workaround: Configure the proxy in the file DU.json with setting [MANUAL].
+* Trying to install the same version of DeskUpdate incorrectly shows a 
+  newer version being already installed.
+* The silent BIOS Update switch /SBU of the command line tool ducmd.exe is 
+  only supported by BIOS packages that have been created with Deskflash 
+  Instant SelfExtractor Packet Generator - DFIGEN 7.20.0093 or later.
+
+CHANGES FOR 5.02.0074
+
+* FIXED: Fixed a bug that prevents use of local DU Databases. 
+
+CHANGES FOR 5.02.0064
+
+* NEW:	Enhanced Logging.
+	Conditions and PCIID-Lists will be found in Logging Directory now
+	HardwareScanneroutput will be additionally stored in Logging Directory
+	New  LogPath  entry in du.json indicates the directory for enhanced logging
+* FIXED: Fixed a bug on LIFEBOOK systems regarding the installation condition of
+         of certain driver.
+
 CHANGES FOR 5.02.0056
 
 * NEW:  Added support for Windows 10 22H2.
@@ -22,13 +76,6 @@ CHANGES FOR 5.02.0056
         interaction. 
 * NEW:	Security: Added support for checking the the file integrity of the 
         batch files inside of BIOS update packages. 
-
-Known issues
-* The weekly / monthly check for updates does not work when a proxy 
-  server is configured.
-  Workaround: Configure the proxy in the file DU.json with setting [MANUAL].
-• Trying to install the same version of DeskUpdate incorrectly shows a 
-  newer version being already installed.
 
 
 CHANGES FOR 5.02.0040
@@ -81,7 +128,7 @@ CHANGES FOR 5.00.0050
          specified [ducmd]
 * FIXED: The switches "/app" and "/drv" work again [ducmd]
 * FIXED: Re-enable the switch "/arb" [ducmd]
-* FIXED: Disable auto update if “/web” is not specified (ignore config in 
+* FIXED: Disable auto update if  /web  is not specified (ignore config in 
          this case) [ducmd]
 * FIXED: Improved compatibility with some proxy servers
 

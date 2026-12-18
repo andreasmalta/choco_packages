@@ -3,15 +3,15 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
    <id>deskupdate</id>
-    <version>5.02.0075</version>
+    <version>5.02.0081</version>
     <packageSourceUrl>https://github.com/andreasmalta/choco_packages/tree/master/deskupdate</packageSourceUrl>
     <owners>aa.malta</owners>
     <title>Fujitsu DeskUpdate (Setup)</title>
     <authors>Fujitsu</authors>
-    <projectUrl>https://support.ts.fujitsu.com/Deskupdate/</projectUrl>
+    <projectUrl>https://support.ts.fujitsu.com/</projectUrl>
     <iconUrl>https://cdn.jsdelivr.net/gh/andreasmalta/choco_packages@master/deskupdate/icon.png</iconUrl>
-    <licenseUrl>https://support.ts.fujitsu.com/content/tou.asp</licenseUrl>
-    <docsUrl>https://support.ts.fujitsu.com/Deskupdate/index.asp</docsUrl>
+    <licenseUrl>https://cdn.jsdelivr.net/gh/andreasmalta/choco_packages@master/deskupdate/license.txt</licenseUrl>
+    <docsUrl>https://cdn.jsdelivr.net/gh/andreasmalta/choco_packages@master/deskupdate/ReleaseNotes.TXT</docsUrl>
     <tags>fujitsu driver desk update</tags>
     <summary>Fujitsu DeskUpdate (Setup)</summary>
     <description>DeskUpdate searches the Fujitsu database for new drivers, BIOS updates and system-specific software packages for your system. You can decide which of the identified packages should be locally installed or updated.</description>
